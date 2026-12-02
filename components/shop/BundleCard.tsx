@@ -156,7 +156,7 @@ export default function BundleCard({ bundleName, variants, mediaByVariant }: Pro
   }
 
   // Pre-order / notify-me for out-of-stock variants — collects an email only,
-  // no payment. Mirakle emails the customer when the length/colour is restocked.
+  // no payment. Mirakale emails the customer when the length/colour is restocked.
   const [preorderOpen, setPreorderOpen] = useState(false);
   const [preorderEmail, setPreorderEmail] = useState('');
   const [preorderBusy, setPreorderBusy] = useState(false);

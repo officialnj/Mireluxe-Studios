@@ -6,7 +6,7 @@ import type { DbShippingSettings } from '@/lib/shop/types';
 
 export const dynamic = 'force-dynamic';
 
-// Flat placeholder — Mirakle's real UK flat shipping rate is not knowable
+// Flat placeholder — Mirakale's real UK flat shipping rate is not knowable
 // from anything in this codebase. £3.99 is a sensible high-street default;
 // confirm the real cost with her before launch and update via this admin
 // form (or the shipping_settings seed row in supabase/migrations).

@@ -48,7 +48,7 @@ export async function GET(request: NextRequest) {
  *    day, including outside the default 08:00-16:00 grid.
  *  - action='blocked': remove one specific DEFAULT start time on a date.
  *    Rejected with 409 if a live (confirmed/pending) booking already starts
- *    at that exact date+time — Mirakle can only block an unbooked slot, per
+ *    at that exact date+time — Mirakale can only block an unbooked slot, per
  *    spec. (`open` overrides are not subject to this check: the availability
  *    engine already treats them as ordinary bookable slots, so a real
  *    booking conflict there just means "already taken," not "invalid.")

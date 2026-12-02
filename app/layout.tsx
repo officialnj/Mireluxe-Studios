@@ -21,7 +21,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'MIRILUXE Studios — Luxury Braid Studio · Wembley, NW London',
   description:
-    'Where braiding is elevated into a luxury experience. Detail-driven, flawless braided styles crafted by Mirakle in a private Wembley studio.',
+    'Where braiding is elevated into a luxury experience. Detail-driven, flawless braided styles crafted by Mirakale in a private Wembley studio.',
   keywords: [
     'braiding',
     'knotless braids',

@@ -9,7 +9,7 @@ import type { DbShippingSettings } from '@/lib/shop/types';
 
 // Explicitly-flagged placeholder — matches the admin Settings page's own
 // fallback (see components/admin/ShippingSettingsForm.tsx). Real UK shipping
-// rates need Mirakle's actual numbers via /admin/settings.
+// rates need Mirakale's actual numbers via /admin/settings.
 const FALLBACK_SHIPPING_SETTINGS: DbShippingSettings = {
   id: true,
   flat_rate_pence: 399,

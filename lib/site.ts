@@ -25,7 +25,7 @@ export const CONTACT = {
   area: 'Wembley · NW London',
   // Address is deliberately vague on the public website (contact page, footer).
   // The exact unit address still only goes out in post-booking emails, see
-  // PRIVATE_STUDIO_DETAILS below. The phone, however, is Mirakle's real mobile
+  // PRIVATE_STUDIO_DETAILS below. The phone, however, is Mirakale's real mobile
   // and is intentionally public now (she wants clients to be able to reach her
   // directly) — it matches PRIVATE_STUDIO_DETAILS.phone used in emails.
   address: 'Wembley, North West London, HA9',
@@ -135,7 +135,7 @@ export const HAIR_INCLUDED = SERVICES.filter((s) =>
 export const REVIEWS = [
   {
     quote:
-      'Mirakle is genuinely an artist. My knotless braids were the neatest I have ever had, and the studio felt like a private retreat from start to finish.',
+      'Mirakale is genuinely an artist. My knotless braids were the neatest I have ever had, and the studio felt like a private retreat from start to finish.',
     author: 'Verified client',
   },
   {
