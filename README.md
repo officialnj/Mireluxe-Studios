@@ -1,6 +1,6 @@
 # MIRILUXE Studios: Website & Booking Platform
 
-The public website, online booking system, hair shop and admin back office for **MIRILUXE Studios**, a hair-braiding studio in Wembley, North West London, run by founder Mirakale De'shane.
+The public website, online booking system, hair shop and admin back office for **MIRILUXE Studios**, a hair-braiding studio in Wembley, North West London, run by founder Mirakle De'shane.
 
 > **Spelling note:** the brand is **MIRILUXE** (live domain `miriluxe.co.uk`). The repository and asset folders use the older spelling **Mireluxe** (`Mireluxe-Studios`, `public/Mireluxe-Studios/`). Both names refer to the same business. Don't "fix" the folder names, because code paths depend on them.
 
@@ -17,7 +17,7 @@ The site replaces two third-party tools the studio used before: **Acuity Schedul
 | **Brand showcase**: hero imagery, about the founder, reviews, gallery of past work | Prospective clients | `/`, `/about`, `/gallery`, `/contact` |
 | **Online booking**: pick a style, add-ons and hair, choose a slot, pay a deposit | Clients | `/book`, `/book/manage/[id]` |
 | **Hair shop**: buy braiding-hair bundles (by length/colour) with shipping, discount codes and pre-orders | Clients | `/shop`, `/shop/checkout` |
-| **Admin back office**: calendar, clients, checkout, catalogue, stock, orders, gallery, settings | Mirakale (studio owner) | `/admin/*` (not linked from public nav) |
+| **Admin back office**: calendar, clients, checkout, catalogue, stock, orders, gallery, settings | Mirakle (studio owner) | `/admin/*` (not linked from public nav) |
 
 ### Key business rules (encoded in code, not just copy)
 

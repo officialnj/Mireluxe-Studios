@@ -13,7 +13,7 @@ export const dynamic = 'force-dynamic';
 // 24h reminder, sends it via Resend, and marks it sent — a single scheduled
 // hit (Vercel Cron or a Netlify Scheduled Function, see
 // docs/INTEGRATIONS.md) covers both windows. POST remains available for
-// manually marking a specific booking's reminder as sent (e.g. if Mirakale
+// manually marking a specific booking's reminder as sent (e.g. if Mirakle
 // handles it by phone and wants to suppress the automated one).
 
 const windowSchema = z.enum(['48h', '24h']);

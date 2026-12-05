@@ -65,7 +65,7 @@ export default async function AdminCheckoutPage() {
       };
     })
     // Keep appointments that either still owe a balance or were settled here
-    // (so Mirakale can see / undo recent collections). Zero-balance, never-owed
+    // (so Mirakle can see / undo recent collections). Zero-balance, never-owed
     // appointments are dropped to keep the list focused.
     .filter((i) => i.balance_pence > 0 || i.balance_collected_at);
 

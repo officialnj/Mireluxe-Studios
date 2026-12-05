@@ -8,13 +8,13 @@ Living handoff doc for any agent (or human) picking this project up. Read this f
 
 ## What this is
 
-A Next.js 14 (App Router) + Supabase booking and shop platform for **MIRILUXE Studios**, a hair-braiding studio in Wembley, London (founder: Mirakale De'shane). Built to match the real functionality of **Acuity Scheduling** (bookings/scheduling) and **Shopify** (product shop) — not a simplified imitation of either.
+A Next.js 14 (App Router) + Supabase booking and shop platform for **MIRILUXE Studios**, a hair-braiding studio in Wembley, London (founder: Mirakle De'shane). Built to match the real functionality of **Acuity Scheduling** (bookings/scheduling) and **Shopify** (product shop) — not a simplified imitation of either.
 
 - **Live site:** https://www.miriluxe.co.uk (also reachable at the default `*.vercel.app` URL)
 - **Hosting:** Vercel. Pushing to the `main` branch on GitHub auto-deploys to production immediately — there is no staging environment and no manual deploy step.
 - **Repo:** `github.com/officialnj/Mireluxe-Studios`, branch `main` is the only long-lived branch.
 - **Database:** Supabase project `olyinnxgsgdlhcnidyod` (eu-west-1). Migrations live in `supabase/migrations/`, currently `0001` through `0018`, all applied via `supabase db push`. **Migrations are the source of truth for schema/data changes — write one for anything beyond a one-off admin-UI edit, and commit it to git** (see Process notes below — this has been missed before).
-- **Admin dashboard:** `/admin/login`. Not linked from the public site nav (removed deliberately — see Recent changes). Mirakale has the direct URL saved. Real Supabase Auth account exists for her (`miriluxestudios@outlook.com`); a row in the `admins` table authorizes it.
+- **Admin dashboard:** `/admin/login`. Not linked from the public site nav (removed deliberately — see Recent changes). Mirakle has the direct URL saved. Real Supabase Auth account exists for her (`miriluxestudios@outlook.com`); a row in the `admins` table authorizes it.
 
 ---
 
@@ -42,7 +42,7 @@ Roughly in order:
 5. **Bundle length/pricing update** — all 6 active bundle products (Body Wave, Burmese Curl, Deep Wave, Italian Curls, Loose Deep Wave, Water Wave) given the full 14"–26" length range with real client-provided pricing; only 18" in stock (qty 10) per product.
 6. **Product videos attached** — 6 short (≤15s, one intentionally 21s per client confirmation) iPhone videos uploaded to Supabase Storage with first-frame posters, wired to each product's 18" variant.
 7. **Admin nav made mobile-friendly** — collapsible hamburger menu below `md`, matching the pattern already proven on the public site's nav.
-8. **Public "Admin login" icon removed from the site nav** — client security request. The `/admin/login` route itself is untouched; Mirakale has the direct link saved separately.
+8. **Public "Admin login" icon removed from the site nav** — client security request. The `/admin/login` route itself is untouched; Mirakle has the direct link saved separately.
 9. **Service catalogue reconciled against the live Acuity booking page** (`bookwithmiriluxe.as.me`) — 2 services renamed (price/duration were already correct, name wasn't), 3 services had an invented "hair included" price removed (base price correct, but Acuity doesn't offer that size with hair included), 5 services archived (`active = false`) with no match anywhere on the live Acuity page. Full detail in `DELETIONS.md`.
 10. **Fixed a real, serious production-only bug**: admin edits (service renames, blocked dates, etc.) were not reliably showing up on the live site, despite routes being marked `dynamic = 'force-dynamic'`. Root cause: Vercel/Next.js caches the Supabase client's internal `fetch()` calls at the platform level, and route-level dynamic config didn't reliably disable this for a third-party library's internal fetches. **Fix:** both server-side Supabase clients (`lib/supabase/server.ts`) now pass an explicit `fetch` wrapper forcing `cache: 'no-store'` on every request. **This is an important gotcha for any future agent** — if live data ever looks stale again despite the database being correct, check this first before assuming it's a logic bug.
 
@@ -70,7 +70,7 @@ While diagnosing it, a temporary debug endpoint was briefly added to a public, u
 
 - `services-carousel-1.jpg`, `services-carousel-2.jpg`, `services-carousel-3.jpg`, and `cta-banner.jpg` — referenced in `lib/site.ts` but never provided by the client; currently broken/missing images on the homepage's services carousel and CTA banner sections.
 - Google Calendar sync — scoped once early in the project (push confirmed bookings, pull busy time) but never built. The client's actual day-to-day calendar is Outlook, not Gmail — confirm this is still wanted, and in what form, before building anything.
-- A handful of services were archived this session for having no match on the live Acuity page (`Smedium Fulani Braids`, `Smedium Fulani Twists`, `18–20 Feed-Ins`, `Medium Lemonade Braids`, `Large Lemonade Braids`) — these can be reactivated with real data if Mirakale confirms she still offers them. See `DELETIONS.md`.
+- A handful of services were archived this session for having no match on the live Acuity page (`Smedium Fulani Braids`, `Smedium Fulani Twists`, `18–20 Feed-Ins`, `Medium Lemonade Braids`, `Large Lemonade Braids`) — these can be reactivated with real data if Mirakle confirms she still offers them. See `DELETIONS.md`.
 
 ---
 
